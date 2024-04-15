@@ -41,10 +41,11 @@ Once user information is retrieved, analysed and confirmed from relevant domains
 
 This request is initiated to get information on booking retrieval. To ensure the request is successful, add `confirmationId` (PNR Locator or Order ID) in the Get Booking Request:
 
+```
 {
   "confirmationId": "XXXXXX"
 }
-
+```
 
 
 ## Display booking and validate Surname
@@ -54,12 +55,12 @@ This request retrieves bookings and confirms if the surname provided during the 
 * `confirmationId` (PNR Locator or Order Id).
 * `Surname` of the lead/first traveller.
 
-
+```
 {
   "confirmationId": "XXXXXX",
   "surname": "Lazarus"
 }
-
+```
 _Note: API confirms surname before retrieving bookings._
 
 
@@ -69,12 +70,14 @@ This request is initiated to retrieve bookings with selected elements of the boo
 * `confirmationId` (PNR Locator or Order Id).
 * `returnOnly` element with a list of parameters you want to be included in the booking retrieval.
 
+``` 
 {
   "confirmationId": "XXXXXX",
   "returnOnly":[
     "TRAVELERS", "FLIGHTS"
   ]
-}
+} 
+```
 
 Note: for more information on the list of `returnOnly` values in the OpenAPI specification, click (add a link)
 
@@ -113,8 +116,9 @@ For more information on the example response parameter on Get Booking, go to [Ge
 ## Example Query
 
 **Request**
-**SQL**
-``GET /api/get-booking?reservation_id=123456
+```SQL
+GET /api/get-booking?reservation_id=123456 
+```
 
 **Response**
 **JSON**

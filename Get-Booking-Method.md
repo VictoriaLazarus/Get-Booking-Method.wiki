@@ -6,7 +6,7 @@ The Get Booking Method is designed to gather relevant data from Sabre Passenger 
 # Technical Overview
 When a user makes a request about Sabre reservations, the Get Booking Method executes internal calls to the Sabre PNRs and Orders to collect relevant information about the user, validate the user, and display a unified response targeted at the user’s need. 
 
-Get Booking Method adequately analyses information from a source supplier/vendor system. It validates the source/user identity by analysing information such as the ConfirmationId and user Surname and presents a holistic view of Sabre reservations. Depending on the request the user enters, Get Booking also executes calls to other Sabre domains like Pricing, Ticketing and so on. 
+Get Booking Method adequately analyses information from a `source supplier/vendor system`. It validates the source/user identity by analysing information such as the `confirmationId` and user's `Surname` and presents a holistic view of Sabre reservations. Depending on the request the user enters, Get Booking also executes calls to other Sabre domains like Pricing, Ticketing and so on. 
 
 For example, a user wants to perform a basic request concerning the travel ticket and enters the question “Can I change my travel ticket?” Get Booking Method executes calls to Sabre Orders, especially the Ticketing and Pricing domains to provide the user with a unified but adequate response. 
 

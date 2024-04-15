@@ -50,7 +50,7 @@ This request is initiated to get information on booking retrieval. To ensure the
 ```
 
 
-## Display booking and validate Surname
+## Display Booking and Validate Surname
 
 This request retrieves bookings and confirms if the surname provided during the request matches the one on the reservation data. To initiate, the request should contain:
 

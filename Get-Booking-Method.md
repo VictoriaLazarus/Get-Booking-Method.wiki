@@ -24,7 +24,126 @@ The purpose of this method is to streamline access to Sabre reservation details 
 
 Here are three basic steps the Get Booking performs to generate a response to a user’s request.
 
-![]("images/Flowchart 6.png")
+
+**Step 1**: Retrieves user’s information 
+When a user initiates a reservation request, Get Booking retrieves information on the PNR Record Locator (RECLOC) value or Sabre Order ID to validate the user or vendor supplier ID.
+
+**Step 2**: Call relevant domains
+Depending on the user’s request, Get Booking can call other Sabre domains like Ticketing to retrieve relevant data about the user’s request.
+
+**Step 3**: Map results
+Once user information is retrieved, analysed and confirmed from relevant domains,  Get Booking maps data to a normalized data model.
+
+
+# Basic Request and Response on Get Booking
+
+## Display Booking
+
+This request is initiated to get information on booking retrieval. To ensure the request is successful, add `confirmationId` (PNR Locator or Order ID) in the Get Booking Request:
+
+{
+  "confirmationId": "XXXXXX"
+}
+
+
+
+## Display booking and validate Surname
+
+This request retrieves bookings and confirms if the surname provided during the request matches the one on the reservation data. To initiate, the request should contain:
+
+* `confirmationId` (PNR Locator or Order Id).
+* `Surname` of the lead/first traveller.
+
+
+{
+  "confirmationId": "XXXXXX",
+  "surname": "Lazarus"
+}
+
+_Note: API confirms surname before retrieving bookings._
+
+
+## Display Selected Elements of the Booking
+
+This request is initiated to retrieve bookings with selected elements of the bookings. To initiate this, ensure you enter the following correctly:
+* `confirmationId` (PNR Locator or Order Id).
+* `returnOnly` element with a list of parameters you want to be included in the booking retrieval.
+
+{
+  "confirmationId": "XXXXXX",
+  "returnOnly":[
+    "TRAVELERS", "FLIGHTS"
+  ]
+}
+
+Note: for more information on the list of `returnOnly` values in the OpenAPI specification, click (add a link)
+
+
+# Examples of Request and Response Parameters on Get Booking
+
+## Request
+Get Booking can be used to initiate different requests on the Sabre reservations. One of which is to retrieve previous reservations. To initiate this, ensure you include the following elements: 
+
+* The `unique id` of the reservation you want to retrieve.
+
+_Note: the `unique id` is the only compulsory element to retrieve previous bookings or reservations._
+
+Other optional elements to include in this request are:
+* `confirmationId`
+* `bookingSource`
+* `givenName`
+* `middleName`
+* `Surname.`
+
+_Note: these optional elements enable the API to have a more granular control of the response._ 
+
+For more information on the example of request parameter on Get Booking, go to [Get Booking request structure](https://developer.sabre.com/get-booking#get-booking-request-structure).
+
+
+## Response
+As mentioned earlier, Get Booking collects and analyses information from Sabre PNRs, Sabre Orders, and other relevant domains to provide a consolidated and unified response.
+
+However, all APIs are not called upon at every request. Rather, Get Booking uses internal logic to streamline its call to relevant domains/APIs. For instance, when a request doesn't need information from the Sabre Orders, Get Booking does not call the Order Management API.
+
+Also, when two or more requests reference the same data APIs, there is a pre-defined priority level that places the Sabre Order information first before the Sabre PNRs. In this case, Get Booking doesn't call the two APIs when one can provide the necessary information. A good example of data in this category is a user phone number which would be entered as part of the details in both the PNRs and Orders. 
+
+
+For more information on the example response parameter on Get Booking, go to [Get Booking response structure.](https://developer.sabre.com/get-booking#get-booking-response-structure)
+
+## Example Query
+
+**Request**
+**SQL**
+``GET /api/get-booking?reservation_id=123456
+
+**Response**
+**JSON**
+``{
+  "reservation_id": "123456",
+  "booking_details": {
+    "passenger_info": {
+      "name": "John Doe",
+      "ticket_status": "Confirmed"
+    },
+    "itinerary": {
+      "origin": "JFK",
+      "destination": "LHR",
+      "departure_date": "2024-05-15",
+      "return_date": "2024-05-20"
+    },
+    "additional_info": {
+      "can_modify_ticket": true,
+      "pricing_details": {
+        "fare": "$500",
+        "taxes": "$100",
+        "total_price": "$600"
+      }
+    }
+  }
+}
+
+
+
 
 
 

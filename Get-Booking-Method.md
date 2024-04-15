@@ -122,7 +122,8 @@ For more information on the example response parameter on Get Booking, go to [Ge
 ## Example Query
 
 **Request**
-A request containing a `confirmationId` and the user `Surname`.
+
+A request with a `confirmationId` and the user `Surname`. This contains both required and optional elements:
 
 ```JSON
 {
@@ -142,7 +143,11 @@ A request containing a `confirmationId` and the user `Surname`.
 }
 ```
 **Response**
-```{
+
+<details>
+<summary>Click me</summary>
+```JSON
+{
   "bookingId": "1SXXX1A2B3C4D",
   "startDate": "2019-07-09",
   "endDate": "2019-07-19",
@@ -1140,6 +1145,8 @@ A request containing a `confirmationId` and the user `Surname`.
   ]
 }
 ```
+</details>
+
 # Possible Errors
 Although Get Booking is designed to cater for all users' requests and provide adequate information on Sabre reservations, some requests might get an error response. When you get an error response, Get Booking includes details of the error like the type, category and description. Below are some possible errors you can get on Get Booking:
 

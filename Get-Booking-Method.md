@@ -79,8 +79,6 @@ This request is initiated to retrieve bookings with selected elements of the boo
 } 
 ```
 
-Note: for more information on the list of `returnOnly` values in the OpenAPI specification, go to 
-
 
 # Examples of Request and Response Parameters on Get Booking
 

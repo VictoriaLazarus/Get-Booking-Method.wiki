@@ -24,7 +24,7 @@ The purpose of this method is to streamline access to Sabre reservation details 
 
 Here are three basic steps the Get Booking performs to generate a response to a user’s request.
 
-![]("C:\Users\USER\Documents\Flowchart 6.png")
+![]("images/Flowchart 6.png")
 
 
 

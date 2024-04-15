@@ -1145,8 +1145,10 @@ A request with a `confirmationId` and the user `Surname`. This contains both req
     }
   ]
 }```
-
 </details>
+
+
+
 
 # Possible Errors
 Although Get Booking is designed to cater for all users' requests and provide adequate information on Sabre reservations, some requests might get an error response. When you get an error response, Get Booking includes details of the error like the type, category and description. Below are some possible errors you can get on Get Booking:

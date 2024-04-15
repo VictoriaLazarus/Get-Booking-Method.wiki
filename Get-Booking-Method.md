@@ -121,8 +121,8 @@ GET /api/get-booking?reservation_id=123456
 ```
 
 **Response**
-**JSON**
-``{
+```JSON
+{
   "reservation_id": "123456",
   "booking_details": {
     "passenger_info": {
@@ -145,7 +145,7 @@ GET /api/get-booking?reservation_id=123456
     }
   }
 }
-
+```
 
 
 

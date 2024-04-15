@@ -36,17 +36,14 @@ Here are three basic steps the Get Booking performs to generate a response to a 
 
 
 **Step 1**: Retrieves user’s information 
-
 When a user initiates a reservation request, Get Booking retrieves information on the PNR Record Locator (RECLOC) value or Sabre Order ID to validate the user or vendor supplier ID.
 
 
 **Step 2**: Call relevant domains
-
 Depending on the user’s request, Get Booking can call other Sabre domains like Ticketing to retrieve relevant data about the user’s request.
 
 
 **Step 3**: Map results
-
 Once user information is retrieved, analysed and confirmed from relevant domains,  Get Booking maps data to a normalized data model.
 
 

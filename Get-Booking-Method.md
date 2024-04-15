@@ -119,7 +119,7 @@ Also, when two or more requests reference the same data APIs, there is a pre-def
 
 For more information on the example response parameter on Get Booking, go to [Get Booking response structure.](https://developer.sabre.com/get-booking#get-booking-response-structure)
 
-## Example Query
+## Parameters
 
 **Request**
 

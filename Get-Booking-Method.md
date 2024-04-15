@@ -24,6 +24,7 @@ The purpose of this method is to streamline access to Sabre reservation details 
 
 Here are three basic steps the Get Booking performs to generate a response to a user’s request.
 
+<img width="269" alt="image" src="https://github.com/VictoriaLazarus/Get-Booking-Method/assets/102685942/8eecf49d-c31b-4890-8217-d495a6469c64">
 
 **Step 1**: Retrieves user’s information 
 When a user initiates a reservation request, Get Booking retrieves information on the PNR Record Locator (RECLOC) value or Sabre Order ID to validate the user or vendor supplier ID.

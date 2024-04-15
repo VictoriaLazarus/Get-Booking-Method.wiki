@@ -1148,6 +1148,22 @@ A request with a `confirmationId` and the user `Surname`. This contains both req
 ```
 </details>
 
+# Possible Errors
+Although Get Booking is designed to cater for all users' requests and provide adequate information on Sabre reservations, some requests might get an error response. When you get an error response, Get Booking includes details of the error like the type, category and description. Below are some possible errors you can get on Get Booking:
+
+Error type | Error Category | Description
+-- | -- | --
+INVALID_MESSAGE | APPLICATION_ERROR | Incorrect booking request.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Cannot retrieve FareOffers. The serviceGetAncillaryOffersRQ returned an authorization failure. Please confirm your used credentials with your account manager.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Cannot retrieve FareRules.The service PO_PNRPricingRQ returned an authorization failure. Please confirm your used credentials with your account manager.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Cannot retrieve electronic document details. The service Get Electronic Document API (TKT_ElectronicDocumentServicesRQ) is available to Sabre travel agency subscribers only. Please confirm your used credentials with your account manager.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Expired or invalid security token.
+
+For more information on possible errors returned by Get Booking, go to [Get Booking - Error List](https://developer.sabre.com/docs/rest_apis/trip/orders/booking_management/help_doc?page=get-booking-error-list) section.
+
+# Conclusion 
+The Get Booking method enhances the Sabre Management API by offering a consolidated and unified view of reservations. This empowers developers to build robust applications that cater to traveler needs.
+
 
 
 

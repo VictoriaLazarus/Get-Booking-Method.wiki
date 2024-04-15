@@ -6,7 +6,7 @@ Get Booking Method is designed to provide a consolidated and standard view of Sa
 It is one of the six **Sabre Booking Management APIs** that make it easy to manage reservations/bookings by offering a set of services that manage the **Sabre PNRs** and **Sabre Orders**. This streamlined approach allows developers (whether experts or beginners) to easily integrate and leverage **Sabre APIs** seamlessly and efficiently.
 
 # Technical Overview
-When a user makes a request about Sabre reservations, Get Booking Method executes internal calls to the Sabre PNRs and Orders to collect relevant information about the user, validate the user, and display a unified response targeted at the user’s need. 
+When a user makes a request about Sabre reservations, Get Booking Method executes internal calls to the Sabre PNRs and Orders to collect relevant information about the user, validate the user, and display a normalized and unified response. 
 
 Get Booking Method adequately analyses information from a `source supplier/vendor system`. It validates the source/user identity by analysing information such as the `confirmationId` and user's `Surname` and presents a holistic view of Sabre reservations. Depending on the request the user enters, Get Booking also executes calls to other Sabre domains like Pricing, Ticketing and so on. 
 
@@ -23,7 +23,7 @@ A valid access token is important to make a request on Get Booking. Tokens can b
 2. For scenarios with a stateful token (ATH), use the [Create Session](https://developer.sabre.com/docs/soap_apis/session_management/create_session). Once you get a successful response, locate the `BinarySecurityToken` element. This contains an authorization token.
 
 # Why Use Get Booking?
-1. Get booking is more than just an API that gathers and analyzes information from Sabre PNRs and Orders. Its responses are not limited to information from these two. Depending on the user’s request. Get Booking calls other Sabre domains to gather and analyse information that is not stored in the Sabre PNR and provide a consolidated and adequate response to the user’s request.
+1. Get booking is more than just an API that gathers and analyzes information from Sabre PNRs and Orders. Its responses are not limited to information from these two. Depending on the user’s request. Get Booking calls other Sabre domains to gather and analyse information and provide a consolidated and unified response to the user’s request.
 2. Get Booking Method makes the booking process very easy by executing internal calls to relevant domains (such as Sabre PNRs and Orders) to gather specific information relevant to a user’s request.
 3. With the Get Booking Method, there is no need for individual/granular APIs because responses are streamlined and specific.
 4. Get Booking simplifies the process of getting information on Sabre reservations. It retrieves reservations in a stateless way. 

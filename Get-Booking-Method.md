@@ -1,4 +1,4 @@
-_Learn more about the Get Booking Method -one of the Sabre Management APIs- to better understand the Sabre Booking Management scope._
+_Learn more about the Get Booking Method -one of the Sabre Booking Management APIs- to better understand the Sabre Booking Management scope._
 
 # Overview
 Get Booking Method is designed to provide a consolidated and standard view of Sabre reservations by gathering relevant data from **Sabre Passenger Name Records (PNRs)** and **Sabre Orders** (part of the [New Distribution Capability](https://developer.sabre.com/guides/travel-agency/services/NDC)) to form a unified response. 

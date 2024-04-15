@@ -17,7 +17,7 @@ The purpose of this method is to streamline access to Sabre reservation details 
 
 # Prerequisite
 
-A valid access token is important to make a request on Get Booking. Tokens can be created in two ways:
+A valid access token is important to make requests on Get Booking. Tokens can be created in two ways:
 
 1. For scenarios with a stateless token (ATK), use the [Create Access Token API](https://developer.sabre.com/docs/soap_apis/session_management/create_access_token). Once you get a successful response, locate the `BinarySecurityToken` element. This contains an ATK token.
 2. For scenarios with a stateful token (ATH), use the [Create Session](https://developer.sabre.com/docs/soap_apis/session_management/create_session). Once you get a successful response, locate the `BinarySecurityToken` element. This contains an authorization token.

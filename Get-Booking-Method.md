@@ -113,7 +113,7 @@ Other optional elements to include in this request are:
 
 _Note: these optional elements enable the API to have a more granular control of the response._ 
 
-For more information on the example of request parameter on Get Booking, go to [Get Booking request structure](https://developer.sabre.com/get-booking#get-booking-request-structure).
+For more information on the request structure, go to [Get Booking request structure](https://developer.sabre.com/get-booking#get-booking-request-structure).
 
 
 ## Response
@@ -124,7 +124,7 @@ However, all APIs are not called upon at every request. Rather, Get Booking uses
 Also, when two or more requests reference the same data APIs, there is a pre-defined priority level that places the Sabre Order information first before the Sabre PNRs. In this case, Get Booking doesn't call the two APIs when one can provide the necessary information. A good example of data in this category is a user phone number which would be entered as part of the details in both the PNRs and Orders. 
 
 
-For more information on the example response parameter on Get Booking, go to [Get Booking response structure.](https://developer.sabre.com/get-booking#get-booking-response-structure)
+For more information on the response structure, go to [Get Booking response structure.](https://developer.sabre.com/get-booking#get-booking-response-structure)
 
 ## Parameters
 

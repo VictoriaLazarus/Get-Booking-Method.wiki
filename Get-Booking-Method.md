@@ -24,7 +24,8 @@ The purpose of this method is to streamline access to Sabre reservation details 
 
 Here are three basic steps the Get Booking performs to generate a response to a user’s request.
 
-![](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Flowchart.drawio#RzVZNb9swDP01wU4rZNlZk%2BOatNuhAYpmwLqjZjGxOtkyZDm29%2BtHxfJX1KDdBmzxxeIzRZHvUYRn4SqtP2mWJxvFQc4o4fUsXM8oDYIwwpdFmha5joIW2GvBndMAbMVPcCBxaCk4FBNHo5Q0Ip%2BCscoyiM0EY1qrauq2U3J6as724AHbmEkf%2FSq4SVp0MScD%2FhnEPulODoj7krLO2QFFwriqRlB4OwtXWinTrtJ6BdKS1%2FHS7rs787VPTENm3rLhvtqsn5c3PI6S%2B2bHCf3ylL53UQ5Mlq7gRzBawAE5p6QsQL%2BzC5HtlMaKhMpcMabpGMK6crs0x9dNlQgD25zFFquwKRBLTCrRCnBZGK1%2B9FRSi7Sak6tg6ZIBbaA%2BW2XQc4dNByrFfBt06TZEju6u35xZDeL1EiUj4T7MXc%2B4ftn3kQdKceFY%2FQ2GQ4%2FhFZPSkqpBwoFhWXg7VMpEVlw4t3RxYdwG1CN3g6RQ8ghFKc2l8xnRC%2BMz9JvVoxAy%2FtHOVbRiyYpCxFPStCozDvYUghbI70dXy5PAqWqhWpgn52zX346Ezp21rrud1mhGxgNogWWCdlibGXBvfp%2FQj9mrUsfw2hT0ZRrpMH9Bhg7De4yT8TBN4yVt3AkPShwvfXer5tMuCAidhmjTd7vGA%2F400OI0UHB1vViOnmlcw%2FQejBcX1WXNyC23DoXXWz1Pf9Fu0T9ot7e2yf%2BSP%2FRUI38m%2F%2Bk08QKd0ft1NdEcflNa9%2BFnL7z9BQ%3D%3D)
+
+
 
 
 

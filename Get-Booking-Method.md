@@ -1,7 +1,7 @@
 _Learn more about the Get Booking Method -one of the Sabre Management APIs- to better understand the Sabre Booking Management scope._
 
 # Overview
-The Get Booking Method is designed to gather relevant data from Sabre Passenger Name Records (PNRs) and Sabre Orders to provide a prompt, consolidated, and unified response to a user’s request about the Sabre reservation. Get Booking Method displays responses formed from a unified perspective based on the information collected and analysed about the user.
+The Get Booking Method is designed to gather relevant data from Sabre Passenger Name Records (PNRs) and Sabre Orders (part of the [New Distribution Capability](https://developer.sabre.com/guides/travel-agency/services/NDC)) to provide a prompt, consolidated, and unified response to a user’s request about the Sabre reservation. Get Booking Method displays responses formed from a unified perspective based on the information collected and analysed about the user.
 
 # Technical Overview
 When a user makes a request about Sabre reservations, the Get Booking Method executes internal calls to the Sabre PNRs and Orders to collect relevant information about the user, validate the user, and display a unified response targeted at the user’s need. 
@@ -79,7 +79,7 @@ This request is initiated to retrieve bookings with selected elements of the boo
 } 
 ```
 
-Note: for more information on the list of `returnOnly` values in the OpenAPI specification, click (add a link)
+Note: for more information on the list of `returnOnly` values in the OpenAPI specification, go to 
 
 
 # Examples of Request and Response Parameters on Get Booking
@@ -126,7 +126,7 @@ GET /api/get-booking?reservation_id=123456
   "reservation_id": "123456",
   "booking_details": {
     "passenger_info": {
-      "name": "John Doe",
+      "name": "Lazarus Victoria",
       "ticket_status": "Confirmed"
     },
     "itinerary": {
@@ -146,6 +146,25 @@ GET /api/get-booking?reservation_id=123456
   }
 }
 ```
+# Possible Errors
+Although Get Booking is designed to cater for all users' requests and provide adequate information on Sabre reservations, some requests might get an error response. When you get an error response, Get Booking error response including the error type, category and description. Below are some possible errors you can get on Get Booking:
+
+Error type | Error Category | Description
+-- | -- | --
+INVALID_MESSAGE | APPLICATION_ERROR | Incorrect booking request.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Cannot retrieve FareOffers. The serviceGetAncillaryOffersRQ returned an authorization failure. Please confirm your used credentials with your account manager.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Cannot retrieve FareRules.The service PO_PNRPricingRQ returned an authorization failure. Please confirm your used credentials with your account manager.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Cannot retrieve electronic document details. The service Get Electronic Document API (TKT_ElectronicDocumentServicesRQ) is available to Sabre travel agency subscribers only. Please confirm your used credentials with your account manager.
+UNAUTHORIZED_ACCESS | UNAUTHORIZED | Expired or invalid security token.
+
+For more information on possible errors returned by Get Booking, go to [Get Booking - Error List](https://developer.sabre.com/docs/rest_apis/trip/orders/booking_management/help_doc?page=get-booking-error-list) section.
+
+# Conclusion 
+The Get Booking method enhances the Sabre Management API by offering a consolidated and unified view of reservations. This empowers developers to build robust applications that cater to traveler needs.
+
+
+
+
 
 
 

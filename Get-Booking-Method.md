@@ -13,6 +13,12 @@ Get Booking Method adequately analyses information from a `source supplier/vendo
 # Purpose
 The purpose of this method is to streamline access to Sabre reservation details and facilitate a more efficient and travel-oriented user experience.
 
+# Prerequisite
+
+A valid access token is important to make a request on Get Booking. Tokens can be created in two ways:
+
+1. For scenarios with a stateless token (ATK), use the [Create Access Token API](https://developer.sabre.com/docs/soap_apis/session_management/create_access_token). Once you get a successful response, locate the BinarySecurityToken element. This contains an ATK token.
+2. For scenarios with a stateful token (ATH), use the [Create Session](https://developer.sabre.com/docs/soap_apis/session_management/create_session). Once you get a successful response, locate the BinarySecurityToken element. This contains an authorization token.
 
 # Why Use Get Booking?
 1. Get booking is more than just an API that gathers and analyzes information from Sabre PNRs and Orders. Its responses are not limited to information from these two. Depending on the user’s request. Get Booking calls other Sabre domains to gather and analyse information that is not stored in the Sabre PNR and provide a consolidated and adequate response to the user’s request.

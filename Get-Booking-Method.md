@@ -146,6 +146,7 @@ A request with a `confirmationId` and the user `Surname`. This contains both req
 
 <details>
 <summary>Click me</summary>
+
 ```JSON
 {
   "bookingId": "1SXXX1A2B3C4D",
@@ -1143,8 +1144,8 @@ A request with a `confirmationId` and the user `Surname`. This contains both req
       "fieldValue": "field value"
     }
   ]
-}
-```
+}```
+
 </details>
 
 # Possible Errors
